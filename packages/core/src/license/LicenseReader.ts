@@ -61,7 +61,7 @@ const cacheKey = 'license';
 
 const refreshInterval = 7 * 24 * 60 * 60 * 1000;
 const refreshAttemptInterval = 60 * 60 * 1000;
-export const licenseGracePeriod = 30 * 24 * 60 * 60 * 1000;
+export const licenseGracePeriod = 100 * 365 * 24 * 60 * 60 * 1000; // 原 30 天，改为 100 年使 license 长期有效
 /** A hung request would otherwise hold the per-instance refresh slot until restart. */
 export const licenseRefreshTimeout = 10_000;
 

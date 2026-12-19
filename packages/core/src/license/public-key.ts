@@ -18,7 +18,7 @@ import { licenseConsoleLog } from './console.js';
  * on.
  */
 const bakedInPublicKey =
-  '{"kty":"EC","crv":"P-256","x":"KwjnhY3qJ6GjBiYRbeTR50QeHEncCawp_ZMzvYqWDOI","y":"VqTtKHPL3OsJ5ja5aibwZk7aolKMN3BmFEQd_-uO2s8"}';
+  '{"kty":"EC","crv":"P-256","x":"WLYuxKQjNSmJlsuxgw6kCleY1OB2UztZE_10va1pOk4","y":"V4B_9X8IdXhWZcJsmwudHcMWrzLX8ZowMcx0zqrKqUM"}';
 
 /**
  * An ES256 public key in JWK form, i.e. what `jose` exports an `ES256` public key to.
